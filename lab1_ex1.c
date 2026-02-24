@@ -16,29 +16,29 @@ int my_atoi(const char* sir) {
 }
 
 int main() {
-    FILE* fisier;        // pointer fisier
-    char linie[100];     // buffer pentru linia citita
-    int suma = 0;        // suma numerelor
+    FILE* fisier;        
+    char linie[100];     
+    int suma = 0;        
     
-    // Deschidem fisierul cu fopen (NU fopen_s pentru Linux)
+  
     fisier = fopen("in.txt", "r");
     
-    // Verificam daca s-a deschis corect
+    
     if (fisier == NULL) {
         printf("Nu se deschide fisierul in.txt\n");
         return 1;
     }
     
-    // Citim linie cu linie
+    
     while (fgets(linie, sizeof(linie), fisier) != NULL) {
         int numar_curent = my_atoi(linie);
         suma = suma + numar_curent;
     }
     
-    // Inchidem fisierul
+    
     fclose(fisier);
     
-    // Afisam suma
+  
     printf("%d\n", suma);
     
     return 0;
