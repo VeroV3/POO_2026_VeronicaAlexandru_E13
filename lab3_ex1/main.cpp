@@ -50,8 +50,8 @@ int main() {
     cout << " (actual 5.5*3.3*2.2=39.93)\n\n";
     
 
-    cout << "5. Any nr of integers :\n"; //apparently also called variadic method 
-    cout << "--------------------------------------------\n";
+    cout << "5. Any nr of integers :\n"; //variadic 
+
 
     int result9 = Math::Add(3, 10, 20, 30); //count and the counted nr.
     cout << "   Math::Add(3, 10, 20, 30) = " << result9 << "\n";
