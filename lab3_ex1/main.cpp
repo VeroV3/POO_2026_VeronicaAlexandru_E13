@@ -101,11 +101,5 @@ int main() {
         cout << "      Math::Add(nullptr, nullptr) = nullptr (as expected)\n";
     }
     
-    // ===== END OF DEMONSTRATION =====
-    cout << "\n========================================\n";
-    cout << "   END OF DEMONSTRATION\n";
-    cout << "========================================\n";
-    
-    // Return 0 means "program completed successfully"
     return 0;
 }
