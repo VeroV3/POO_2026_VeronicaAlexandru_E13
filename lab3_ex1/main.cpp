@@ -65,36 +65,33 @@ int main() {
     cout << "6. string concat method\n";
 
     
-    // CASE 1: Normal strings
+    // Case 1.if Normal strings
     cout << "   Case 1: Both strings valid\n";
-    // Call Add(const char*, const char*)
     char* strResult = Math::Add("Hello", " World");
     
-    // Check if we got a valid result (not nullptr)
+    // if strings, not nullptr
     if (strResult != nullptr) {
         cout << "      Math::Add(\"Hello\", \" World\") = \"";
         cout << strResult << "\"\n";
-        
-        // IMPORTANT: We MUST free the memory!
-        // delete[] is for arrays (which our string is)
+
         delete[] strResult;
     }
     
-    // CASE 2: First string is nullptr
+    // CASE 2. First string is nullptr
     cout << "   Case 2: First string is nullptr\n";
     strResult = Math::Add(nullptr, "World");
     if (strResult == nullptr) {
         cout << "      Math::Add(nullptr, \"World\") = nullptr (as expected)\n";
     }
     
-    // CASE 3: Second string is nullptr
+    // CASE 3. Second string is nullptr
     cout << "   Case 3: Second string is nullptr\n";
     strResult = Math::Add("Hello", nullptr);
     if (strResult == nullptr) {
         cout << "      Math::Add(\"Hello\", nullptr) = nullptr (as expected)\n";
     }
     
-    // CASE 4: Both strings are nullptr
+    // CASE 4. Both strings are nullptr
     cout << "   Case 4: Both strings are nullptr\n";
     strResult = Math::Add(nullptr, nullptr);
     if (strResult == nullptr) {

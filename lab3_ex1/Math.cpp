@@ -73,7 +73,7 @@ char* Math::Add(const char* str1, const char* str2) {
  
     int totalLength = len1 + len2 + 1;
  
-    char* result = new char[totalLength];
+    char* result = new char[totalLength]; 
     strcpy(result, str1);
     
     strcat(result, str2);
