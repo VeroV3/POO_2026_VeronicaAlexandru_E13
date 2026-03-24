@@ -1,6 +1,6 @@
 #ifndef SORT_H
 #define SORT_H
-
+#include <initializer_list>
 class Sort {
 private:
     int* arr;           // Pointer to dynamically allocated array
