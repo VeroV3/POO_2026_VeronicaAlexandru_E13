@@ -66,8 +66,6 @@ Sort::Sort(const char* str) {
             count++;
         }
     }
-    
-
     arr = new int[count];
     char* token;    
     char* copy = strdup(str);    

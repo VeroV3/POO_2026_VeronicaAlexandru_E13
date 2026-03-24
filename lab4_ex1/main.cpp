@@ -6,7 +6,7 @@ int main() {
     // Test all constructors
     
     //Random values constructor
-    cout << "1. Random values (10 numbers between 1-100):" << endl;
+    cout << "1. Random values (intre 1-100):" << endl;
     Sort s1(10, 1, 100);
     s1.Print();
     
