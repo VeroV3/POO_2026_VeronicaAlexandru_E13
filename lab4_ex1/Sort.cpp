@@ -109,7 +109,7 @@ void Sort::BubbleSort(bool ascendent) {
     }
 }
 
-// ===== INSERTION SORT =====
+//Insertion sort
 void Sort::InsertSort(bool ascendent) {
     for(int i = 1; i < count; i++) {
         int key = arr[i];
