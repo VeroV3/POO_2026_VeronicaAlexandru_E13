@@ -1,6 +1,6 @@
 #include "bmw.h"
 
-BMW::BMW() : Car("BMW", 65.0, 8.0, 120.0, 150.0, 90.0) {}
+BMW::BMW() : Car("BMW", 65.0, 8.0, 100.0, 100.0, 90.0) {}
 
 double BMW::GetFuelCapacity() const {
     return fuelCapacity;
