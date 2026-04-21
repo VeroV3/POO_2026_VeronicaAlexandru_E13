@@ -1,7 +1,7 @@
 #include "Number.h"     
 #include <cctype>        //for toupper
 #include <cmath>         //for pow
-#include <cstdio>        // classic printf
+#include <cstdio>        
 
 template<typename T>
 T max(T a, T b) {
@@ -152,7 +152,7 @@ Number::Number(Number&& other) noexcept {
 Number::~Number() {
     delete[] digits;
 }
-//copy
+
 Number& Number::operator=(const Number& other) {
     if (this != &other) {
         delete[] digits;
@@ -167,7 +167,7 @@ Number& Number::operator=(const Number& other) {
     return *this;
 }
 
-//move
+
 Number& Number::operator=(Number&& other) noexcept {
     if (this != &other) {
         delete[] digits;

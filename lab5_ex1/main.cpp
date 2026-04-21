@@ -4,7 +4,7 @@
 
 int main() {
   
-    // Constructorul principal (cu string și bază)
+    // Constructorul principal (cu string și bază)  
     Number n1("10110010", 2);   // Număr binar (baza 2)
     Number n2("734", 8);         // Număr octal (baza 8)
     Number n3("FF", 16);         // Număr hexazecimal (baza 16)
