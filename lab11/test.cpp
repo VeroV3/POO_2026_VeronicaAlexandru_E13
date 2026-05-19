@@ -26,7 +26,6 @@ void bubbleSort(vector<T>& arr) {
 
 
 
-// Funcție pentru a compara doigata cod vectori
 bool suntEgale(const vector<int>& a, const vector<int>& b) {
     if (a.size() != b.size()) return false;
     for (size_t i = 0; i < a.size(); i++) {
@@ -35,7 +34,6 @@ bool suntEgale(const vector<int>& a, const vector<int>& b) {
     return true;
 }
    
-//  Funcție pentru a afișa un vector
 void afiseazaVector(const vector<int>& v) {
     for (int x : v) {
         cout << x << " ";
@@ -43,13 +41,13 @@ void afiseazaVector(const vector<int>& v) {
     cout << endl;
 }
 
-// TESTER PRINCIPAL
+
 int main() {
     cout << "Test sort \n\n";
     
     int testeEsuate = 0;
     
-    // Test 1: Vector deja sortat crescător
+    
     vector<int> test1 = {1, 2, 3, 4, 5};
     vector<int> original1 = test1;
     bubbleSort(test1);
@@ -67,7 +65,7 @@ int main() {
         cout << "OK\n";
     }
     
-    // Test 2: Vector sortat descrescător
+   
     vector<int> test2 = {5, 4, 3, 2, 1};
     vector<int> original2 = test2;
     bubbleSort(test2);
@@ -85,7 +83,7 @@ int main() {
         cout << "OK\n";
     }
     
-    // Test 3: Vector aleator
+   
     vector<int> test3 = {3, 7, 1, 9, 2, 5};
     vector<int> original3 = test3;
     bubbleSort(test3);
@@ -103,7 +101,7 @@ int main() {
         cout << "OK\n";
     }
     
-    // Test 4: Vector cu duplicate
+
     vector<int> test4 = {3, 1, 3, 2, 1, 2};
     vector<int> original4 = test4;
     bubbleSort(test4);
@@ -121,7 +119,7 @@ int main() {
         cout << "OK\n";
     }
     
-    // Test 5: Vector cu un element
+    
     vector<int> test5 = {42};
     vector<int> original5 = test5;
     bubbleSort(test5);
@@ -135,7 +133,7 @@ int main() {
         cout << "OK\n";
     }
     
-    // Test 6: Vector gol
+   
     vector<int> test6 = {};
     vector<int> original6 = test6;
     bubbleSort(test6);
@@ -149,7 +147,7 @@ int main() {
         cout << "OK\n";
     }
     
-    // Test 7: Vector cu 2 elemente
+    
     vector<int> test7 = {2, 1};
     vector<int> original7 = test7;
     bubbleSort(test7);
@@ -167,8 +165,8 @@ int main() {
         cout << "OK\n";
     }
     
-    // Rezumat
-    cout << "\n=== REZUMAT ===\n";
+   
+    cout << "\n REZUMAT\n";
     cout << "Teste esuate: " << testeEsuate << " din 7\n";
     
     return 0;
