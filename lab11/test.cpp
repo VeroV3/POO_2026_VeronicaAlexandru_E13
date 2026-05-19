@@ -26,7 +26,7 @@ void bubbleSort(vector<T>& arr) {
 
 
 
-// Funcție pentru a compara doi vectori
+// Funcție pentru a compara doigata cod vectori
 bool suntEgale(const vector<int>& a, const vector<int>& b) {
     if (a.size() != b.size()) return false;
     for (size_t i = 0; i < a.size(); i++) {
@@ -34,8 +34,8 @@ bool suntEgale(const vector<int>& a, const vector<int>& b) {
     }
     return true;
 }
-
-// Funcție pentru a afișa un vector
+   
+//  Funcție pentru a afișa un vector
 void afiseazaVector(const vector<int>& v) {
     for (int x : v) {
         cout << x << " ";
