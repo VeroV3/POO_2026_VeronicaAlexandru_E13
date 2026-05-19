@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/sorting_test.dir/sorting_test.cpp.o -o sorting_test  lib/libgtest_main.a lib/libgtest.a 

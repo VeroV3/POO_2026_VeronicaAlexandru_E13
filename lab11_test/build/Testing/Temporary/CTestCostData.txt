@@ -1,0 +1,16 @@
+BubbleSortTest.VectorDejaSortat 1 0.00291442
+BubbleSortTest.VectorDescrescator 0 0
+BubbleSortTest.VectorAleator 0 0
+BubbleSortTest.VectorCuDuplicate 0 0
+BubbleSortTest.VectorUnElement 1 0.00290071
+BubbleSortTest.VectorGol 1 0.00241711
+BubbleSortTest.VectorDouaElemente 0 0
+BubbleSortTest.VectorCuNegative 0 0
+BubbleSortTest.VectorCuDouble 0 0
+---
+BubbleSortTest.VectorDescrescator
+BubbleSortTest.VectorAleator
+BubbleSortTest.VectorCuDuplicate
+BubbleSortTest.VectorDouaElemente
+BubbleSortTest.VectorCuNegative
+BubbleSortTest.VectorCuDouble

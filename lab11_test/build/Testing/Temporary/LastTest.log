@@ -1,0 +1,306 @@
+Start testing: May 19 15:43 UTC
+----------------------------------------------------------
+1/9 Testing: BubbleSortTest.VectorDejaSortat
+1/9 Test: BubbleSortTest.VectorDejaSortat
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorDejaSortat" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorDejaSortat" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorDejaSortat
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorDejaSortat
+[       OK ] BubbleSortTest.VectorDejaSortat (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BubbleSortTest.VectorDejaSortat" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorDejaSortat" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/9 Testing: BubbleSortTest.VectorDescrescator
+2/9 Test: BubbleSortTest.VectorDescrescator
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorDescrescator" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorDescrescator" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorDescrescator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorDescrescator
+/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/sorting_test.cpp:25: Failure
+Expected equality of these values:
+  v
+    Which is: { 5, 4, 3, 2, 1 }
+  expected
+    Which is: { 1, 2, 3, 4, 5 }
+[  FAILED  ] BubbleSortTest.VectorDescrescator (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] BubbleSortTest.VectorDescrescator
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"BubbleSortTest.VectorDescrescator" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorDescrescator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/9 Testing: BubbleSortTest.VectorAleator
+3/9 Test: BubbleSortTest.VectorAleator
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorAleator" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorAleator" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorAleator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorAleator
+/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/sorting_test.cpp:36: Failure
+Expected equality of these values:
+  v
+    Which is: { 3, 7, 1, 9, 2, 5 }
+  expected
+    Which is: { 1, 2, 3, 5, 7, 9 }
+[  FAILED  ] BubbleSortTest.VectorAleator (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] BubbleSortTest.VectorAleator
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"BubbleSortTest.VectorAleator" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorAleator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/9 Testing: BubbleSortTest.VectorCuDuplicate
+4/9 Test: BubbleSortTest.VectorCuDuplicate
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorCuDuplicate" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorCuDuplicate" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorCuDuplicate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorCuDuplicate
+/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/sorting_test.cpp:47: Failure
+Expected equality of these values:
+  v
+    Which is: { 3, 1, 3, 2, 1, 2 }
+  expected
+    Which is: { 1, 1, 2, 2, 3, 3 }
+[  FAILED  ] BubbleSortTest.VectorCuDuplicate (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] BubbleSortTest.VectorCuDuplicate
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"BubbleSortTest.VectorCuDuplicate" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorCuDuplicate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/9 Testing: BubbleSortTest.VectorUnElement
+5/9 Test: BubbleSortTest.VectorUnElement
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorUnElement" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorUnElement" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorUnElement
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorUnElement
+[       OK ] BubbleSortTest.VectorUnElement (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BubbleSortTest.VectorUnElement" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorUnElement" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/9 Testing: BubbleSortTest.VectorGol
+6/9 Test: BubbleSortTest.VectorGol
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorGol" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorGol" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorGol
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorGol
+[       OK ] BubbleSortTest.VectorGol (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BubbleSortTest.VectorGol" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorGol" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/9 Testing: BubbleSortTest.VectorDouaElemente
+7/9 Test: BubbleSortTest.VectorDouaElemente
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorDouaElemente" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorDouaElemente" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorDouaElemente
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorDouaElemente
+/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/sorting_test.cpp:82: Failure
+Expected equality of these values:
+  v
+    Which is: { 2, 1 }
+  expected
+    Which is: { 1, 2 }
+[  FAILED  ] BubbleSortTest.VectorDouaElemente (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] BubbleSortTest.VectorDouaElemente
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"BubbleSortTest.VectorDouaElemente" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorDouaElemente" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/9 Testing: BubbleSortTest.VectorCuNegative
+8/9 Test: BubbleSortTest.VectorCuNegative
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorCuNegative" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorCuNegative" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorCuNegative
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorCuNegative
+/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/sorting_test.cpp:94: Failure
+Expected equality of these values:
+  v
+    Which is: { -3, 5, -1, 0, 2 }
+  expected
+    Which is: { -3, -1, 0, 2, 5 }
+[  FAILED  ] BubbleSortTest.VectorCuNegative (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] BubbleSortTest.VectorCuNegative
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"BubbleSortTest.VectorCuNegative" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorCuNegative" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/9 Testing: BubbleSortTest.VectorCuDouble
+9/9 Test: BubbleSortTest.VectorCuDouble
+Command: "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test" "--gtest_filter=BubbleSortTest.VectorCuDouble" "--gtest_also_run_disabled_tests"
+Directory: /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build
+"BubbleSortTest.VectorCuDouble" start time: May 19 15:43 UTC
+Output:
+----------------------------------------------------------
+Running main() from /workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BubbleSortTest.VectorCuDouble
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BubbleSortTest
+[ RUN      ] BubbleSortTest.VectorCuDouble
+/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/sorting_test.cpp:106: Failure
+Expected equality of these values:
+  v
+    Which is: { 3.5, 1.2, 4.8, 2.1 }
+  expected
+    Which is: { 1.2, 2.1, 3.5, 4.8 }
+[  FAILED  ] BubbleSortTest.VectorCuDouble (0 ms)
+[----------] 1 test from BubbleSortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] BubbleSortTest.VectorCuDouble
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"BubbleSortTest.VectorCuDouble" end time: May 19 15:43 UTC
+"BubbleSortTest.VectorCuDouble" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 19 15:43 UTC

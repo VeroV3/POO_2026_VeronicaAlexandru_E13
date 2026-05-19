@@ -1,0 +1,5 @@
+if(EXISTS "/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test[1]_tests.cmake")
+  include("/workspaces/POO_2026_VeronicaAlexandru_E13/lab11_test/build/sorting_test[1]_tests.cmake")
+else()
+  add_test(sorting_test_NOT_BUILT sorting_test_NOT_BUILT)
+endif()
